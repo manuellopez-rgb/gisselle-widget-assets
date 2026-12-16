@@ -1,0 +1,116 @@
+{
+  "version": "0.5.0-B",
+  "requires": "economy-manifest.json",
+  "sprite_size": {
+    "width": 512,
+    "height": 512,
+    "format": "PNG RGBA"
+  },
+  "room": {
+    "id": "dining",
+    "label": "Comedor",
+    "day": "room-dining-day.png",
+    "night": "room-dining-night.png",
+    "width": 768,
+    "height": 512,
+    "sprite_anchor": {
+      "x": 0.5,
+      "y": 0.94
+    }
+  },
+  "preferences": {
+    "favorite_bonus_affinity": 5,
+    "reveal_on_first_successful_consumption": true,
+    "favorite_ids": [
+      "cookie",
+      "ramen"
+    ],
+    "persist_discovery": true
+  },
+  "poses": {
+    "apple": {
+      "file": "eating-apple.png",
+      "room": "dining",
+      "anchor": {
+        "x": 0.51,
+        "y": 0.928
+      },
+      "scale_relative_to_idle": 0.8,
+      "favorite": false,
+      "reaction": "¡Qué fresca y crujiente!",
+      "fallback_file": "idle.png"
+    },
+    "cookie": {
+      "file": "activity-cookie-optimized.png",
+      "room": "dining",
+      "anchor": {
+        "x": 0.493,
+        "y": 0.938
+      },
+      "scale_relative_to_idle": 0.8,
+      "favorite": true,
+      "reaction": "¡Galletitas! Son de mis favoritas.",
+      "fallback_file": "activity-cookie.png"
+    },
+    "ramen": {
+      "file": "eating-ramen.png",
+      "room": "dining",
+      "anchor": {
+        "x": 0.502,
+        "y": 0.928
+      },
+      "scale_relative_to_idle": 0.8,
+      "favorite": true,
+      "reaction": "¡Ramen calentito! Me encanta.",
+      "fallback_file": "idle.png"
+    },
+    "pizza": {
+      "file": "eating-pizza.png",
+      "room": "dining",
+      "anchor": {
+        "x": 0.496,
+        "y": 0.928
+      },
+      "scale_relative_to_idle": 0.8,
+      "favorite": false,
+      "reaction": "¡Qué rica está esta pizza!",
+      "fallback_file": "idle.png"
+    },
+    "chocolate": {
+      "file": "eating-chocolate.png",
+      "room": "dining",
+      "anchor": {
+        "x": 0.51,
+        "y": 0.926
+      },
+      "scale_relative_to_idle": 0.8,
+      "favorite": false,
+      "reaction": "Un poquito de chocolate alegra mi día.",
+      "fallback_file": "idle.png"
+    },
+    "tea": {
+      "file": "eating-tea.png",
+      "room": "dining",
+      "anchor": {
+        "x": 0.504,
+        "y": 0.926
+      },
+      "scale_relative_to_idle": 0.8,
+      "favorite": false,
+      "reaction": "Qué bien me sienta un té calentito.",
+      "fallback_file": "idle.png"
+    },
+    "cake": {
+      "file": "eating-cake.png",
+      "room": "dining",
+      "anchor": {
+        "x": 0.499,
+        "y": 0.926
+      },
+      "scale_relative_to_idle": 0.8,
+      "favorite": false,
+      "reaction": "¡Está delicioso este pastel!",
+      "fallback_file": "idle.png"
+    }
+  }
+}
