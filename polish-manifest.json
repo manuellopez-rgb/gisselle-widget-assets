@@ -1,0 +1,78 @@
+{
+  "version": "0.4.1",
+  "width": 512,
+  "height": 512,
+  "format": "PNG RGBA",
+  "type": "static-activity-poses",
+  "anchor_units": "fraction of sprite canvas",
+  "activities": {
+    "sleeping": {
+      "file": "activity-sleeping-optimized.png",
+      "room": "bedroom",
+      "anchor": {
+        "x": 0.525,
+        "y": 0.795
+      },
+      "scale_relative_to_idle": 0.85,
+      "fallback_file": "activity-sleeping.png"
+    },
+    "laptop": {
+      "file": "activity-laptop-optimized.png",
+      "room": "workstation",
+      "anchor": {
+        "x": 0.513,
+        "y": 0.971
+      },
+      "scale_relative_to_idle": 0.85,
+      "fallback_file": "activity-laptop.png"
+    },
+    "cookie": {
+      "file": "activity-cookie-optimized.png",
+      "room": "lounge",
+      "anchor": {
+        "x": 0.493,
+        "y": 0.938
+      },
+      "scale_relative_to_idle": 0.8,
+      "fallback_file": "activity-cookie.png"
+    },
+    "controller": {
+      "file": "activity-controller-optimized.png",
+      "room": "gaming",
+      "anchor": {
+        "x": 0.515,
+        "y": 0.936
+      },
+      "scale_relative_to_idle": 0.8,
+      "fallback_file": "activity-controller.png"
+    },
+    "reading": {
+      "file": "activity-reading-optimized.png",
+      "room": "lounge",
+      "anchor": {
+        "x": 0.493,
+        "y": 0.949
+      },
+      "scale_relative_to_idle": 0.8,
+      "fallback_file": "activity-reading.png"
+    },
+    "affection": {
+      "file": "activity-affection-optimized.png",
+      "room": "lounge",
+      "anchor": {
+        "x": 0.481,
+        "y": 0.973
+      },
+      "scale_relative_to_idle": 1.0,
+      "fallback_file": "activity-affection.png"
+    }
+  },
+  "sleeping_composite": {
+    "day": "scene-sleeping-day.png",
+    "night": "scene-sleeping-night.png",
+    "width": 768,
+    "height": 512,
+    "mode": "replace both room and sprite while sleeping",
+    "fallback": "bedroom background plus sleeping sprite"
+  }
+}
