@@ -1,0 +1,130 @@
+{
+  "version": "0.5.0-C",
+  "requires": [
+    "economy-manifest.json",
+    "food-manifest.json"
+  ],
+  "icon_size": {
+    "width": 256,
+    "height": 256,
+    "format": "PNG RGBA"
+  },
+  "achievements": [
+    {
+      "id": "bond",
+      "title": "Primer vínculo",
+      "description": "Alcanza 100 puntos de afinidad.",
+      "criterion": {
+        "metric": "affinity",
+        "target": 100
+      },
+      "reward_gc": 25,
+      "icon": "badge-bond.png"
+    },
+    {
+      "id": "food-explorer",
+      "title": "Exploradora gastronómica",
+      "description": "Prueba los siete alimentos.",
+      "criterion": {
+        "metric": "unique_foods_consumed",
+        "target": 7
+      },
+      "reward_gc": 50,
+      "icon": "badge-food-explorer.png"
+    },
+    {
+      "id": "fortune",
+      "title": "Pequeña fortuna",
+      "description": "Acumula 500 G-Coins.",
+      "criterion": {
+        "metric": "wallet_balance",
+        "target": 500
+      },
+      "reward_gc": 50,
+      "icon": "badge-fortune.png"
+    },
+    {
+      "id": "daily-companion",
+      "title": "Compañía diaria",
+      "description": "Interactúa durante siete días diferentes.",
+      "criterion": {
+        "metric": "distinct_interaction_days",
+        "target": 7
+      },
+      "reward_gc": 75,
+      "icon": "badge-daily-companion.png"
+    },
+    {
+      "id": "gamer",
+      "title": "Compañera gamer",
+      "description": "Juega con Gisselle 25 veces.",
+      "criterion": {
+        "metric": "successful_play_count",
+        "target": 25
+      },
+      "reward_gc": 30,
+      "icon": "badge-gamer.png"
+    },
+    {
+      "id": "level-ten",
+      "title": "Vínculo especial",
+      "description": "Alcanza el nivel 10.",
+      "criterion": {
+        "metric": "level",
+        "target": 10
+      },
+      "reward_gc": 100,
+      "icon": "badge-level-ten.png"
+    },
+    {
+      "id": "home-explorer",
+      "title": "Hogar dulce hogar",
+      "description": "Visita las cinco habitaciones.",
+      "criterion": {
+        "metric": "unique_rooms_visited",
+        "target": 5
+      },
+      "reward_gc": 25,
+      "icon": "badge-home-explorer.png"
+    },
+    {
+      "id": "favorites",
+      "title": "Buen gusto",
+      "description": "Descubre sus dos alimentos favoritos.",
+      "criterion": {
+        "metric": "unique_favorites_discovered",
+        "target": 2
+      },
+      "reward_gc": 30,
+      "icon": "badge-favorites.png"
+    }
+  ],
+  "daily_gift": {
+    "icon": "reward-chest.png",
+    "reward_gc": 10,
+    "limit": "once per local calendar day",
+    "streak_required": false,
+    "claim": "manual"
+  },
+  "celebration": {
+    "file": "activity-celebration.png",
+    "width": 512,
+    "height": 512,
+    "anchor": {
+      "x": 0.5,
+      "y": 0.95
+    },
+    "scale_relative_to_idle": 1,
+    "room": "current",
+    "fallback_file": "activity-affection-optimized.png"
+  },
+  "rules": {
+    "claim": "manual once unlocked; each ID only once",
+    "persist_unlocks_and_claims": true,
+    "max_badges_per_page": 4,
+    "max_images_per_view": 8,
+    "no_retroactive_inferred_events": true,
+    "no_xp_for_claims": true,
+    "no_interaction_reward_for_claims": true
+  }
+}
