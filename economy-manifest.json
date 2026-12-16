@@ -1,0 +1,24 @@
+{
+  "version": "0.5.0-A",
+  "currency": {"name": "G-Coins", "symbol": "GC", "icon": "economy-coin.png", "initial_balance": 100},
+  "inventory": {"icon": "economy-inventory.png", "starter_items": {"cookie": 2, "tea": 1}},
+  "rewards": {
+    "eligible_interaction": 2,
+    "max_rewarded_interactions_per_day": 20,
+    "interaction_reward_cooldown_seconds": 60,
+    "first_eligible_interaction_daily": 10,
+    "per_new_level": 25
+  },
+  "catalog": [
+    {"id":"apple","label":"Manzana","icon":"food-apple.png","price":0,"always_available":true,"effects":{"wellbeing":10}},
+    {"id":"cookie","label":"Galletas","icon":"food-cookie.png","price":5,"effects":{"wellbeing":10}},
+    {"id":"ramen","label":"Ramen","icon":"food-ramen.png","price":15,"effects":{"wellbeing":30}},
+    {"id":"pizza","label":"Pizza","icon":"food-pizza.png","price":20,"effects":{"wellbeing":40}},
+    {"id":"chocolate","label":"Chocolate","icon":"food-chocolate.png","price":10,"effects":{"fun":15}},
+    {"id":"tea","label":"Té","icon":"food-tea.png","price":8,"effects":{"energy":10}},
+    {"id":"cake","label":"Pastel","icon":"food-cake.png","price":25,"effects":{"fun":20}}
+  ],
+  "asset_format": "PNG RGBA",
+  "asset_size": {"width": 256, "height": 256},
+  "notes": "Economy is fictional and local. Apple is consumed directly without balance or stock deduction. No real-money purchases. Only cookie uses existing specific eating pose in phase A; other food-specific poses are reserved for phase B."
+}
