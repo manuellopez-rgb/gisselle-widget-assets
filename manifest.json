@@ -1,0 +1,21 @@
+{
+  "character": "Gisselle",
+  "width": 512,
+  "height": 512,
+  "format": "PNG RGBA",
+  "type": "key-poses",
+  "sprites": {
+    "idle": "idle.png",
+    "blink": "blink.png",
+    "sleep": "sleep.png",
+    "wave": "wave.png",
+    "jump": "jump.png",
+    "work": "work.png",
+    "review": "review.png",
+    "look": "look.png",
+    "waiting": "waiting.png",
+    "run-right": "run-right.png",
+    "run-left": "run-left.png",
+    "failed": "failed.png"
+  }
+}
