@@ -1,0 +1,14 @@
+{
+  "version": "0.3.0",
+  "width": 768,
+  "height": 512,
+  "format": "PNG",
+  "aspect_ratio": "3:2",
+  "sprite_anchor": {"x": 0.5, "y": 0.94},
+  "rooms": {
+    "bedroom": {"day":"room-bedroom-day.png","night":"room-bedroom-night.png"},
+    "workstation": {"day":"room-workstation-day.png","night":"room-workstation-night.png"},
+    "lounge": {"day":"room-lounge-day.png","night":"room-lounge-night.png"},
+    "gaming": {"day":"room-gaming-day.png","night":"room-gaming-night.png"}
+  }
+}
